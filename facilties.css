@@ -1,0 +1,89 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #111;
+    color: white;
+}
+
+/* Top Section */
+.styling {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.styling h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.styling p {
+    line-height: 1.6;
+    color: #ccc;
+    max-width: 900px;
+    margin: auto;
+}
+
+/* Boxes Common Style */
+.box1,
+.box2,
+.box3 {
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 28px;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: white;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+}
+
+/* Background Images (apni image ka naam yaha likhna) */
+.box1 {
+    background-image: url("https://imgs.search.brave.com/wG5NJ8em3f9ufYCWkdkdtFrZK9pUZUGn33Gu20OpAt8/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS5nZXR0eWltYWdl/cy5jb20vaWQvODQ0/MDY5MjY4L3Bob3Rv/L3Jvdy1vZi1kdW1i/YmVsbC1mb3Itd29y/ay1vdXQtd2VpZ2h0/LXRyYWluaW5nLWF0/LWd5bS5qcGc_cz02/MTJ4NjEyJnc9MCZr/PTIwJmM9ajhCYnVS/NWNzb2JBU0czNEpj/Q3JucW02VEpWck1G/cG9WSFZJRVR2X3U3/TT0");
+}
+
+.box2 {
+    background-image: url("https://imgs.search.brave.com/ErvULoauWZCDSd-Q6enAXWaWnsguIESJkTc0Pf-9ZLA/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly90aHVt/YnMuZHJlYW1zdGlt/ZS5jb20vYi9zcG9y/dC1neW0tZXF1aXBt/ZW50LWZpdG5lc3Mt/Ym9keS1idWlsZGlu/Zy13b3Jrb3V0LXRy/YWluaW5nLWJhcmJl/bGwtYmFycy1kdW1i/YmVsbHMta2V0dGxl/YmVsbHMtYmFsbHMt/c3RhbmQtMTQwODI2/MjQ4LmpwZw");
+}
+
+.box3 {
+    background-image: url("https://imgs.search.brave.com/khm4XK-w5C5O-V6FgIKVNbHvyGqfdQ-QLbvefg_ww8U/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/Zml0bmVzc3N1cGVy/c3RvcmUuY29tL2Nk/bi9zaG9wL2ZpbGVz/L21haW4tYmFubmVy/LndlYnA_dj0xNzU5/NzkwNjA4JndpZHRo/PTEwMDA");
+}
+
+/* Dark Overlay for better text visibility */
+.box1::before,
+.box2::before,
+.box3::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+}
+
+.box1,
+.box2,
+.box3 {
+    position: relative;
+    z-index: 1;
+}
+
+/* Desktop Layout */
+@media (min-width: 768px) {
+    .box1,
+    .box2,
+    .box3 {
+        width: 33.33%;
+        float: left;
+    }
+}
